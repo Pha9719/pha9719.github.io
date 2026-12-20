@@ -65,8 +65,8 @@
   .block{margin:2.5rem 0 0}
   .small{font-size:.85rem}
   .timeline{list-style:none;border-left:2px solid var(--border);margin-left:.5rem;padding-left:1.25rem}
-  .timeline li{position:relative;display:grid;grid-template-columns:4.5rem minmax(0,1fr);gap:1rem;padding:0 0 1.5rem}
-  .timeline li::before{content:"";position:absolute;left:calc(-1.25rem - 7px);top:.45rem;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+  .timeline > li{position:relative;display:grid;grid-template-columns:4.5rem minmax(0,1fr);gap:1rem;padding:0 0 1.5rem}
+  .timeline > li::before{content:"";position:absolute;left:calc(-1.25rem - 7px);top:.45rem;width:12px;height:12px;border-radius:50%;background:var(--accent)}
   .timeline .yr{font-family:var(--font-mono);font-weight:600;font-size:1.15rem;color:var(--accent)}
   .timeline img{width:100%;max-width:420px;aspect-ratio:3/2;object-fit:cover;border-radius:var(--radius);margin-top:.6rem}
   .career{list-style:none;display:grid;gap:.75rem}
@@ -121,6 +121,12 @@
   @media (prefers-reduced-motion:reduce){*{transition:none!important}}
   a.btn{display:inline-block;text-decoration:none}
   @media (max-width:720px){.fam-a .hero-img{order:-1}}
+  .tl-list{list-style:none;margin:.6rem 0 0;padding:0;max-width:62ch}
+  .tl-list li{display:grid;grid-template-columns:9.5rem minmax(0,1fr);gap:.75rem;padding:.4rem 0;border-bottom:1px solid #2E2E2E;font-size:.95rem;color:#B3B3B3}
+  .tl-list li:last-child{border-bottom:0}
+  .tl-list strong{color:#FFFFFF}
+  .tl-when{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:.82rem;color:#FF6B2C;padding-top:.15rem}
+  @media (max-width:560px){.tl-list li{grid-template-columns:minmax(0,1fr);gap:.1rem}}
 </style>
 </head>
 <body>
@@ -196,7 +202,12 @@
         <ol class="timeline">
           <li><span class="yr">2026</span><div><h3>Two half marathons, two finishes</h3><p class="muted">Midnight and Techcombank Marathon.</p><img src="img/medal21.jpg" style="width:240px;aspect-ratio:auto" alt="21.1 km finisher medal"></div></li>
           <li><span class="yr">2023</span><div><h3>Graduated, started working</h3><p class="muted">Graduation day with friends.</p><img src="img/grad.jpg" alt="Jayce in graduation gown with friends"></div></li>
-          <li><span class="yr">2019</span><div><h3>The FTU years</h3><p class="muted">Foreign Trade University, Ho Chi Minh City. Friends and good times.</p><div class="pair"><img src="img/ftu.jpg" alt="Jayce in a red BIT shirt as a student"><img src="img/friends.jpg" alt="Jayce with friends under a flower trellis"></div></div></li>
+          <li><span class="yr">2019</span><div><h3>The FTU years</h3><p class="muted">Foreign Trade University, Ho Chi Minh City. Friends and good times.</p><ul class="tl-list">
+            <li><span class="tl-when">2019 — 2022</span><span><strong>Marketing Officer</strong> · BIT</span></li>
+            <li><span class="tl-when">03/2020 — 01/2021</span><span><strong>Marketing</strong> · VSIC · video editing, campaign planning</span></li>
+            <li><span class="tl-when">2020</span><span><strong>Champion</strong> · SIFE Enactus Regional Cup (SRC)</span></li>
+            <li><span class="tl-when">2021</span><span><strong>Marketing Leader</strong> · SRC Regional Cup</span></li>
+          </ul><div class="pair"><img src="img/ftu.jpg" alt="Jayce in a red BIT shirt as a student"><img src="img/friends.jpg" alt="Jayce with friends under a flower trellis"></div></div></li>
         </ol>
         <p class="muted small">More years and photos coming.</p>
       </section>
